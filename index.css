@@ -1,0 +1,65 @@
+/* Fondo */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(#00111f, #00335c);
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Título con animación */
+.titulo {
+    font-size: 4rem;
+    color: white;
+    text-align: center;
+    animation: brillo 2.5s infinite alternate;
+    z-index: 10;
+}
+
+
+@keyframes brillo {
+    0% {
+        text-shadow: 0 0 10px #00c8ff,
+            0 0 20px #00c8ff;
+    }
+
+    100% {
+        text-shadow: 0 0 20px #ffeb3b,
+            0 0 40px #ffeb3b;
+    }
+}
+
+/* Confeti */
+.confetti-piece {
+    position: absolute;
+    top: -20px;
+    /* Inicia justo fuera de la pantalla */
+    width: 10px;
+    height: 10px;
+    opacity: 0.9;
+    transform: rotate(45deg);
+    animation: caer linear infinite;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Confeti */
+.confetti-piece {
+    position: absolute;
+    top: -20px;
+    /* Inicia justo fuera de la pantalla */
+    width: 10px;
+    height: 10px;
+    opacity: 0.9;
+
+    transform: rotate(45deg);
+    animation: caer linear infinite;
+}
